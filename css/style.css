@@ -1,0 +1,38 @@
+.form{
+    width: 800px;
+    height: 500px;
+    margin-right: auto;
+    margin-left: auto;
+    box-shadow: 10px 10px 20px 20px grey;
+}
+
+.user{
+    padding: 20px;
+    text-align: center;
+}
+
+.email{
+    padding: 20px;
+    text-align: center;
+}
+
+.reset,.submit{
+    background-color: blue;
+    color: white;
+    padding: 10px 80px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+
+}
+
+.btn{
+    text-align: center;
+}
+
+.img{
+    width: 400px;
+    height: 300px;
+    border-radius: 10px 10px 0px 0px;
+   margin-left: 20px;
+}
